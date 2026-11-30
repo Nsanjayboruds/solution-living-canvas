@@ -4,9 +4,9 @@
   "description": "Living Canvas Server",
   "main": "dist/app.js",
   "scripts": {
-    "start": "node init && node dist/app.js",
-    "dev": "node init && ts-node-dev --respawn --transpile-only app.ts",
-    "build": "node init && tsc",
+    "start": "node dist/app.js",
+    "dev": "ts-node-dev --respawn --transpile-only app.ts",
+    "build": "tsc",
     "watch": "tsc -w"
   },
   "author": "",
